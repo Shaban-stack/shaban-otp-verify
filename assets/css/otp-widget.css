@@ -1,0 +1,80 @@
+.wpotp-widget {
+	margin-top: 8px;
+	font-family: inherit;
+	font-size: 13px;
+}
+
+.wpotp-row,
+.wpotp-otp-row {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+
+.wpotp-otp-row {
+	margin-top: 8px;
+}
+
+.wpotp-send-btn,
+.wpotp-confirm-btn,
+.wpotp-resend-btn {
+	background: var(--wpotp-brand, #2563eb);
+	color: #fff;
+	border: none;
+	border-radius: 6px;
+	padding: 8px 14px;
+	font-size: 13px;
+	font-weight: 500;
+	cursor: pointer;
+	transition: opacity 0.15s ease;
+}
+
+.wpotp-send-btn:disabled,
+.wpotp-confirm-btn:disabled,
+.wpotp-resend-btn:disabled {
+	opacity: 0.5;
+	cursor: not-allowed;
+}
+
+.wpotp-resend-btn {
+	background: transparent;
+	color: var(--wpotp-brand, #2563eb);
+	border: 1px solid var(--wpotp-brand, #2563eb);
+}
+
+.wpotp-otp-input {
+	border: 1px solid #d1d5db;
+	border-radius: 6px;
+	padding: 8px 10px;
+	font-size: 14px;
+	letter-spacing: 2px;
+	width: 140px;
+}
+
+.wpotp-status {
+	font-size: 12.5px;
+}
+
+.wpotp-status-info    { color: #6b7280; }
+.wpotp-status-success { color: #16a34a; font-weight: 500; }
+.wpotp-status-error   { color: #dc2626; font-weight: 500; }
+
+.wpotp-field-verified {
+	background-color: #f0fdf4 !important;
+	border-color: #16a34a !important;
+}
+
+.wpotp-recaptcha-container {
+	/* invisible reCAPTCHA renders no visible UI unless a challenge is needed */
+}
+
+.wpotp-cc {
+	border: 1px solid #d1d5db;
+	border-radius: 6px;
+	padding: 7px 8px;
+	font-size: 13px;
+	width: auto;
+}
+.wpotp-login { margin-top: 18px; padding-top: 14px; border-top: 1px solid #e5e7eb; }
+.wpotp-login-title { margin-bottom: 8px; font-weight: 600; }
