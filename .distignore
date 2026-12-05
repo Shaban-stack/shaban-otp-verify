@@ -1,5 +1,19 @@
+# Files excluded from the WordPress.org release (everything else ships)
 /.git
 /.github
 /.wordpress-org
+/node_modules
+/tests
 .distignore
 .gitignore
+.gitattributes
+.editorconfig
+README.md
+CHANGELOG.md
+composer.json
+composer.lock
+package.json
+package-lock.json
+*.zip
+*.log
+.DS_Store
