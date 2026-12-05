@@ -52,19 +52,6 @@ $wpotp_s = WPOTP_Settings::get_all();
 					</div>
 				</div>
 
-				<script>
-				(function () {
-					var sel = document.getElementById('wpotp-provider');
-					function show() {
-						document.querySelectorAll('.wpotp-provider-group').forEach(function (g) {
-							g.style.display = g.getAttribute('data-provider') === sel.value ? '' : 'none';
-						});
-					}
-					sel.addEventListener('change', show);
-					show();
-				})();
-				</script>
-
 				<hr class="wpotp-divider" />
 
 				<h2 class="wpotp-card-title">Behavior</h2>
