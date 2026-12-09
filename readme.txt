@@ -49,6 +49,12 @@ No. Firebase sends the code straight from the visitor's browser, so limits must 
 
 Firebase gives a small number of free SMS per day for testing. For real customers it needs the Blaze (pay-as-you-go) plan; Google bills you directly per SMS.
 
+== Screenshots ==
+
+1. Settings: choose the provider and enter your Firebase project details.
+2. Forms: switch OTP on for individual Contact Form 7 forms.
+3. A "Verify Number" button next to the phone field on the front end.
+
 == Changelog ==
 
 = 1.0.0 =
